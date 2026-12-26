@@ -1,0 +1,25 @@
+[package]
+name = "buzzer-firmware"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "buzzer-firmware"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+cortex-m-rt = "0.7.7"
+defmt = "1.2.0"
+defmt-rtt = "1.3.1"
+embassy-executor = "0.10.0"
+embassy-rp = { version = "0.10.0", features = [
+    "executor-thread",
+    "rp2040",
+    "time-driver",
+    "critical-section-impl",
+    "defmt"
+] }
+embassy-time = "0.5.2"
+panic-probe = "1.0.0"
