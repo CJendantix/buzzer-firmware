@@ -1,2629 +1,703 @@
 {
- "version": 1,
- "author": "CJendantix",
- "editor": "wokwi",
- "parts": [
-  {
-   "type": "wokwi-breadboard",
-   "id": "bb1",
-   "top": -118.2,
-   "left": -266,
-   "attrs": {}
-  },
-  {
-   "type": "wokwi-pi-pico",
-   "id": "pico",
-   "top": -114.3,
-   "left": -192.25,
-   "rotate": 270,
-   "attrs": {}
-  },
-  {
-   "type": "wokwi-74hc595",
-   "id": "sr1",
-   "top": -30,
-   "left": -52.16,
-   "attrs": {}
-  },
-  {
-   "type": "wokwi-74hc595",
-   "id": "sr2",
-   "top": -30,
-   "left": 24.64,
-   "attrs": {}
-  },
-  {
-   "type": "wokwi-74hc595",
-   "id": "sr3",
-   "top": -30,
-   "left": 101.44,
-   "attrs": {}
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn1",
-   "top": 97,
-   "left": -420,
-   "attrs": {
-    "color": "green",
-    "xray": "1",
-    "label": "RESET"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn2",
-   "top": 155,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-1"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn3",
-   "top": 213,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-2"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn4",
-   "top": 271,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-3"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn5",
-   "top": 329,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-4"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn6",
-   "top": 387,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-5"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn7",
-   "top": 445,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-6",
-    "bounce": "1"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn8",
-   "top": 503,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-7"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn9",
-   "top": 561,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-8"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn10",
-   "top": 619,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-9"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn11",
-   "top": 677,
-   "left": -420,
-   "attrs": {
-    "color": "red",
-    "xray": "1",
-    "label": "T1-10"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn12",
-   "top": 735,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-1"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn13",
-   "top": 793,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-2"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn14",
-   "top": 851,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-3"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn15",
-   "top": 909,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-4"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn16",
-   "top": 967,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-5"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn21",
-   "top": -173,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-10"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn20",
-   "top": -231,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-9"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn19",
-   "top": -289,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-8"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn18",
-   "top": -347,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-7"
-   }
-  },
-  {
-   "type": "wokwi-pushbutton",
-   "id": "btn17",
-   "top": -405,
-   "left": -420,
-   "attrs": {
-    "color": "blue",
-    "xray": "1",
-    "label": "T2-6",
-    "bounce": "1"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r1",
-   "top": 273.8,
-   "left": -49.4,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led1",
-   "top": 312,
-   "left": -35,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-1"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r2",
-   "top": 273.8,
-   "left": -4.4,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led2",
-   "top": 312,
-   "left": 10,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-2"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r3",
-   "top": 273.8,
-   "left": 40.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led3",
-   "top": 312,
-   "left": 55,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-3"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r4",
-   "top": 273.8,
-   "left": 85.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led4",
-   "top": 312,
-   "left": 100,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-4"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r5",
-   "top": 273.8,
-   "left": 130.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led5",
-   "top": 312,
-   "left": 145,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-5"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r6",
-   "top": 273.8,
-   "left": 175.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led6",
-   "top": 312,
-   "left": 190,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-6"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r7",
-   "top": 273.8,
-   "left": 220.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led7",
-   "top": 312,
-   "left": 235,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-7"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r8",
-   "top": 273.8,
-   "left": 265.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led8",
-   "top": 312,
-   "left": 280,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-8"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r9",
-   "top": 273.8,
-   "left": 310.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led9",
-   "top": 312,
-   "left": 325,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-9"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r10",
-   "top": 273.8,
-   "left": 355.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "330"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led10",
-   "top": 312,
-   "left": 370,
-   "rotate": 180,
-   "attrs": {
-    "color": "red",
-    "label": "T1-10"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r11",
-   "top": 273.8,
-   "left": 430.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led11",
-   "top": 312,
-   "left": 445,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-1"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r12",
-   "top": 273.8,
-   "left": 475.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led12",
-   "top": 312,
-   "left": 490,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-2"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r13",
-   "top": 273.8,
-   "left": 520.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led13",
-   "top": 312,
-   "left": 535,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-3"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r14",
-   "top": 273.8,
-   "left": 565.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led14",
-   "top": 312,
-   "left": 580,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-4"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r15",
-   "top": 273.8,
-   "left": 610.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led15",
-   "top": 312,
-   "left": 625,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-5"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r16",
-   "top": 273.8,
-   "left": 655.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led16",
-   "top": 312,
-   "left": 670,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-6"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r17",
-   "top": 273.8,
-   "left": 700.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led17",
-   "top": 312,
-   "left": 715,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-7"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r18",
-   "top": 273.8,
-   "left": 745.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led18",
-   "top": 312,
-   "left": 760,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-8"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r19",
-   "top": 273.8,
-   "left": 790.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led19",
-   "top": 312,
-   "left": 805,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-9"
-   }
-  },
-  {
-   "type": "wokwi-resistor",
-   "id": "r20",
-   "top": 273.8,
-   "left": 835.6,
-   "rotate": 90,
-   "attrs": {
-    "value": "100"
-   }
-  },
-  {
-   "type": "wokwi-led",
-   "id": "led20",
-   "top": 312,
-   "left": 850,
-   "rotate": 180,
-   "attrs": {
-    "color": "blue",
-    "label": "T2-10"
-   }
-  }
- ],
- "connections": [
-  [
-   "sr1:Q1",
-   "bb1:21b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q2",
-   "bb1:22b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q3",
-   "bb1:23b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q4",
-   "bb1:24b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q5",
-   "bb1:25b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q6",
-   "bb1:26b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q7",
-   "bb1:27b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:GND",
-   "bb1:28b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:VCC",
-   "bb1:21t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q0",
-   "bb1:22t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:DS",
-   "bb1:23t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:OE",
-   "bb1:24t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:STCP",
-   "bb1:25t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:SHCP",
-   "bb1:26t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:MR",
-   "bb1:27t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr1:Q7S",
-   "bb1:28t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q1",
-   "bb1:29b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q2",
-   "bb1:30b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q3",
-   "bb1:31b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q4",
-   "bb1:32b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q5",
-   "bb1:33b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q6",
-   "bb1:34b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q7",
-   "bb1:35b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:GND",
-   "bb1:36b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:VCC",
-   "bb1:29t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q0",
-   "bb1:30t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:DS",
-   "bb1:31t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:OE",
-   "bb1:32t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:STCP",
-   "bb1:33t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:SHCP",
-   "bb1:34t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:MR",
-   "bb1:35t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr2:Q7S",
-   "bb1:36t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q1",
-   "bb1:37b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q2",
-   "bb1:38b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q3",
-   "bb1:39b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q4",
-   "bb1:40b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q5",
-   "bb1:41b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q6",
-   "bb1:42b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q7",
-   "bb1:43b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:GND",
-   "bb1:44b.f",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:VCC",
-   "bb1:37t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q0",
-   "bb1:38t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:DS",
-   "bb1:39t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:OE",
-   "bb1:40t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:STCP",
-   "bb1:41t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:SHCP",
-   "bb1:42t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:MR",
-   "bb1:43t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "sr3:Q7S",
-   "bb1:44t.e",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP0",
-   "bb1:1b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP1",
-   "bb1:2b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.1",
-   "bb1:3b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP2",
-   "bb1:4b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP3",
-   "bb1:5b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP4",
-   "bb1:6b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP5",
-   "bb1:7b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.2",
-   "bb1:8b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP6",
-   "bb1:9b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP7",
-   "bb1:10b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP8",
-   "bb1:11b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP9",
-   "bb1:12b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.3",
-   "bb1:13b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP10",
-   "bb1:14b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP11",
-   "bb1:15b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP12",
-   "bb1:16b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP13",
-   "bb1:17b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.4",
-   "bb1:18b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP14",
-   "bb1:19b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP15",
-   "bb1:20b.h",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:VBUS",
-   "bb1:1t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:VSYS",
-   "bb1:2t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.8",
-   "bb1:3t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:3V3_EN",
-   "bb1:4t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:3V3",
-   "bb1:5t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:ADC_VREF",
-   "bb1:6t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP28",
-   "bb1:7t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.7",
-   "bb1:8t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP27",
-   "bb1:9t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP26",
-   "bb1:10t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:RUN",
-   "bb1:11t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP22",
-   "bb1:12t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.6",
-   "bb1:13t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP21",
-   "bb1:14t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP20",
-   "bb1:15t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP19",
-   "bb1:16t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP18",
-   "bb1:17t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GND.5",
-   "bb1:18t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP17",
-   "bb1:19t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "pico:GP16",
-   "bb1:20t.c",
-   "",
-   [
-    "$bb"
-   ]
-  ],
-  [
-   "bb1:3t.a",
-   "bb1:tn.1",
-   "black",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:5t.a",
-   "bb1:tp.1",
-   "red",
-   [
-    "v-19.2",
-    "h-28.8",
-    "v-19.2"
-   ]
-  ],
-  [
-   "bb1:18b.j",
-   "bb1:bn.14",
-   "black",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tp.16",
-   "bb1:21t.a",
-   "red",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tp.21",
-   "bb1:27t.a",
-   "red",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tn.19",
-   "bb1:24t.a",
-   "black",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tp.23",
-   "bb1:29t.a",
-   "red",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tp.28",
-   "bb1:35t.a",
-   "red",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tn.25",
-   "bb1:32t.a",
-   "black",
-   [
-    "v-0.1",
-    "h8.8"
-   ]
-  ],
-  [
-   "bb1:tp.30",
-   "bb1:37t.a",
-   "red",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tp.35",
-   "bb1:43t.a",
-   "red",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:tn.32",
-   "bb1:40t.a",
-   "black",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:bn.22",
-   "bb1:28b.j",
-   "black",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:bn.29",
-   "bb1:36b.j",
-   "black",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:bn.35",
-   "bb1:44b.j",
-   "black",
-   [
-    "v-1.3",
-    "h8.8"
-   ]
-  ],
-  [
-   "bb1:10t.a",
-   "bb1:25t.a",
-   "green",
-   [
-    "v-19.2",
-    "h144"
-   ]
-  ],
-  [
-   "bb1:25t.b",
-   "bb1:33t.a",
-   "green",
-   [
-    "v-28.8",
-    "h76.8"
-   ]
-  ],
-  [
-   "bb1:33t.b",
-   "bb1:41t.a",
-   "green",
-   [
-    "v-28.8",
-    "h76.8"
-   ]
-  ],
-  [
-   "bb1:12t.a",
-   "bb1:26t.a",
-   "yellow",
-   [
-    "v-9.6",
-    "h134.4"
-   ]
-  ],
-  [
-   "bb1:26t.b",
-   "bb1:34t.a",
-   "yellow",
-   [
-    "v-19.2",
-    "h76.8"
-   ]
-  ],
-  [
-   "bb1:34t.b",
-   "bb1:42t.a",
-   "yellow",
-   [
-    "v-19.2",
-    "h76.8"
-   ]
-  ],
-  [
-   "bb1:14t.a",
-   "bb1:23t.a",
-   "orange",
-   [
-    "v-28.8",
-    "h86.4"
-   ]
-  ],
-  [
-   "bb1:28t.a",
-   "bb1:31t.a",
-   "orange",
-   [
-    "v-28.8",
-    "h28.8"
-   ]
-  ],
-  [
-   "bb1:36t.a",
-   "bb1:39t.a",
-   "orange",
-   [
-    "v-28.8",
-    "h28.8"
-   ]
-  ],
-  [
-   "bb1:1b.j",
-   "btn1:1.r",
-   "gold",
-   [
-    "v75.1",
-    "h-109.2"
-   ]
-  ],
-  [
-   "bb1:2b.j",
-   "btn2:1.r",
-   "gold",
-   [
-    "v133.1",
-    "h-118.8"
-   ]
-  ],
-  [
-   "bb1:4b.j",
-   "btn3:1.r",
-   "gold",
-   [
-    "v191.1",
-    "h-138.0"
-   ]
-  ],
-  [
-   "bb1:5b.j",
-   "btn4:1.r",
-   "gold",
-   [
-    "v249.1",
-    "h-147.6"
-   ]
-  ],
-  [
-   "bb1:6b.j",
-   "btn5:1.r",
-   "gold",
-   [
-    "v307.1",
-    "h-157.2"
-   ]
-  ],
-  [
-   "bb1:7b.j",
-   "btn6:1.r",
-   "gold",
-   [
-    "v365.1",
-    "h-166.8"
-   ]
-  ],
-  [
-   "bb1:9b.j",
-   "btn7:1.r",
-   "gold",
-   [
-    "v423.1",
-    "h-186.0"
-   ]
-  ],
-  [
-   "bb1:10b.j",
-   "btn8:1.r",
-   "gold",
-   [
-    "v481.1",
-    "h-195.6"
-   ]
-  ],
-  [
-   "bb1:11b.j",
-   "btn9:1.r",
-   "gold",
-   [
-    "v539.1",
-    "h-205.2"
-   ]
-  ],
-  [
-   "bb1:12b.j",
-   "btn10:1.r",
-   "gold",
-   [
-    "v597.1",
-    "h-214.8"
-   ]
-  ],
-  [
-   "bb1:14b.j",
-   "btn11:1.r",
-   "gold",
-   [
-    "v655.1",
-    "h-234.0"
-   ]
-  ],
-  [
-   "bb1:15b.j",
-   "btn12:1.r",
-   "gold",
-   [
-    "v713.1",
-    "h-243.6"
-   ]
-  ],
-  [
-   "bb1:16b.j",
-   "btn13:1.r",
-   "gold",
-   [
-    "v771.1",
-    "h-253.2"
-   ]
-  ],
-  [
-   "bb1:17b.j",
-   "btn14:1.r",
-   "gold",
-   [
-    "v829.1",
-    "h-262.8"
-   ]
-  ],
-  [
-   "bb1:19b.j",
-   "btn15:1.r",
-   "gold",
-   [
-    "v887.1",
-    "h-282.0"
-   ]
-  ],
-  [
-   "bb1:20b.j",
-   "btn16:1.r",
-   "gold",
-   [
-    "v945.1",
-    "h-291.6"
-   ]
-  ],
-  [
-   "bb1:15t.a",
-   "btn21:1.r",
-   "blue",
-   [
-    "v-89.3",
-    "h-243.6"
-   ]
-  ],
-  [
-   "bb1:16t.a",
-   "btn20:1.r",
-   "blue",
-   [
-    "v-147.3",
-    "h-253.2"
-   ]
-  ],
-  [
-   "bb1:17t.a",
-   "btn19:1.r",
-   "blue",
-   [
-    "v-205.3",
-    "h-262.8"
-   ]
-  ],
-  [
-   "bb1:19t.a",
-   "btn18:1.r",
-   "blue",
-   [
-    "v-263.3",
-    "h-282.0"
-   ]
-  ],
-  [
-   "bb1:20t.a",
-   "btn17:1.r",
-   "blue",
-   [
-    "v-321.3",
-    "h-291.6"
-   ]
-  ],
-  [
-   "btn1:2.l",
-   "bb1:bn.17",
-   "black",
-   [
-    "h-10",
-    "v-29",
-    "h387.8"
-   ]
-  ],
-  [
-   "btn2:2.l",
-   "bb1:bn.16",
-   "black",
-   [
-    "h-16",
-    "v-91",
-    "h384.2"
-   ]
-  ],
-  [
-   "btn3:2.l",
-   "bb1:bn.15",
-   "black",
-   [
-    "h-22",
-    "v-153",
-    "h371.0"
-   ]
-  ],
-  [
-   "btn4:2.l",
-   "bb1:bn.13",
-   "black",
-   [
-    "h-28",
-    "v-215",
-    "h357.8"
-   ]
-  ],
-  [
-   "btn5:2.l",
-   "bb1:bn.12",
-   "black",
-   [
-    "h-34",
-    "v-277",
-    "h354.2"
-   ]
-  ],
-  [
-   "btn6:2.l",
-   "bb1:bn.11",
-   "black",
-   [
-    "h-40",
-    "v-339",
-    "h350.6"
-   ]
-  ],
-  [
-   "btn7:2.l",
-   "bb1:bn.10",
-   "black",
-   [
-    "h-46",
-    "v-401",
-    "h337.4"
-   ]
-  ],
-  [
-   "btn8:2.l",
-   "bb1:bn.9",
-   "black",
-   [
-    "h-52",
-    "v-463",
-    "h333.8"
-   ]
-  ],
-  [
-   "btn9:2.l",
-   "bb1:bn.8",
-   "black",
-   [
-    "h-58",
-    "v-525",
-    "h330.2"
-   ]
-  ],
-  [
-   "btn10:2.l",
-   "bb1:bn.7",
-   "black",
-   [
-    "h-64",
-    "v-587",
-    "h326.6"
-   ]
-  ],
-  [
-   "btn11:2.l",
-   "bb1:bn.6",
-   "black",
-   [
-    "h-70",
-    "v-649",
-    "h323.0"
-   ]
-  ],
-  [
-   "btn12:2.l",
-   "bb1:bn.5",
-   "black",
-   [
-    "h-76",
-    "v-711",
-    "h309.8"
-   ]
-  ],
-  [
-   "btn13:2.l",
-   "bb1:bn.4",
-   "black",
-   [
-    "h-82",
-    "v-773",
-    "h306.2"
-   ]
-  ],
-  [
-   "btn14:2.l",
-   "bb1:bn.3",
-   "black",
-   [
-    "h-88",
-    "v-835",
-    "h302.6"
-   ]
-  ],
-  [
-   "btn15:2.l",
-   "bb1:bn.2",
-   "black",
-   [
-    "h-94",
-    "v-897",
-    "h299.0"
-   ]
-  ],
-  [
-   "btn16:2.l",
-   "bb1:bn.1",
-   "black",
-   [
-    "h-100",
-    "v-959",
-    "h295.4"
-   ]
-  ],
-  [
-   "btn21:2.l",
-   "bb1:tn.6",
-   "black",
-   [
-    "h-10",
-    "v6",
-    "h263.0"
-   ]
-  ],
-  [
-   "btn20:2.l",
-   "bb1:tn.5",
-   "black",
-   [
-    "h-16",
-    "v70",
-    "h249.8"
-   ]
-  ],
-  [
-   "btn19:2.l",
-   "bb1:tn.4",
-   "black",
-   [
-    "h-22",
-    "v134",
-    "h246.2"
-   ]
-  ],
-  [
-   "btn18:2.l",
-   "bb1:tn.3",
-   "black",
-   [
-    "h-28",
-    "v198",
-    "h242.6"
-   ]
-  ],
-  [
-   "btn17:2.l",
-   "bb1:tn.2",
-   "black",
-   [
-    "h-34",
-    "v262",
-    "h239.0"
-   ]
-  ],
-  [
-   "bb1:22t.b",
-   "r1:1",
-   "red",
-   [
-    "h-14.4",
-    "v285.1",
-    "h36.6",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r1:2",
-   "led1:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "bb1:21b.j",
-   "r2:1",
-   "red",
-   [
-    "v183.1",
-    "h76.8",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r2:2",
-   "led2:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led1:C",
-   "led2:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:22b.j",
-   "r3:1",
-   "red",
-   [
-    "v177.1",
-    "h112.2",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r3:2",
-   "led3:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led2:C",
-   "led3:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:23b.j",
-   "r4:1",
-   "red",
-   [
-    "v171.1",
-    "h147.6",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r4:2",
-   "led4:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led3:C",
-   "led4:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:24b.j",
-   "r5:1",
-   "red",
-   [
-    "v165.1",
-    "h183.0",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r5:2",
-   "led5:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led4:C",
-   "led5:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:25b.j",
-   "r6:1",
-   "red",
-   [
-    "v159.1",
-    "h218.4",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r6:2",
-   "led6:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led5:C",
-   "led6:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:26b.j",
-   "r7:1",
-   "red",
-   [
-    "v153.1",
-    "h253.8",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r7:2",
-   "led7:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led6:C",
-   "led7:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:27b.j",
-   "r8:1",
-   "red",
-   [
-    "v147.1",
-    "h289.2",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r8:2",
-   "led8:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led7:C",
-   "led8:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:30t.b",
-   "r9:1",
-   "red",
-   [
-    "h-14.4",
-    "v237.1",
-    "h319.8",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r9:2",
-   "led9:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led8:C",
-   "led9:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:29b.j",
-   "r10:1",
-   "red",
-   [
-    "v135.1",
-    "h360.0",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r10:2",
-   "led10:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led9:C",
-   "led10:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:30b.j",
-   "r11:1",
-   "blue",
-   [
-    "v129.1",
-    "h425.4",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r11:2",
-   "led11:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led10:C",
-   "led11:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:31b.j",
-   "r12:1",
-   "blue",
-   [
-    "v123.1",
-    "h460.8",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r12:2",
-   "led12:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led11:C",
-   "led12:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:32b.j",
-   "r13:1",
-   "blue",
-   [
-    "v117.1",
-    "h496.2",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r13:2",
-   "led13:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led12:C",
-   "led13:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:33b.j",
-   "r14:1",
-   "blue",
-   [
-    "v111.1",
-    "h531.6",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r14:2",
-   "led14:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led13:C",
-   "led14:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:34b.j",
-   "r15:1",
-   "blue",
-   [
-    "v105.1",
-    "h567.0",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r15:2",
-   "led15:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led14:C",
-   "led15:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:35b.j",
-   "r16:1",
-   "blue",
-   [
-    "v99.1",
-    "h602.4",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r16:2",
-   "led16:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led15:C",
-   "led16:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:38t.b",
-   "r17:1",
-   "blue",
-   [
-    "h-14.4",
-    "v189.1",
-    "h633.0",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r17:2",
-   "led17:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led16:C",
-   "led17:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:37b.j",
-   "r18:1",
-   "blue",
-   [
-    "v87.1",
-    "h673.2",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r18:2",
-   "led18:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led17:C",
-   "led18:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:38b.j",
-   "r19:1",
-   "blue",
-   [
-    "v81.1",
-    "h708.6",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r19:2",
-   "led19:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led18:C",
-   "led19:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "bb1:39b.j",
-   "r20:1",
-   "blue",
-   [
-    "v75.1",
-    "h744.0",
-    "*",
-    "v-10"
-   ]
-  ],
-  [
-   "r20:2",
-   "led20:A",
-   "green",
-   [
-    "v0"
-   ]
-  ],
-  [
-   "led19:C",
-   "led20:C",
-   "black",
-   [
-    "h8",
-    "v55",
-    "*",
-    "h8",
-    "v55"
-   ]
-  ],
-  [
-   "led20:C",
-   "bb1:bn.50",
-   "black",
-   [
-    "h8",
-    "v55",
-    "h40",
-    "v-305"
-   ]
-  ]
- ],
- "dependencies": {}
+  "version": 1,
+  "author": "CJendantix",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard", "id": "bb1", "top": -118.2, "left": -266, "attrs": {} },
+    {
+      "type": "wokwi-pi-pico",
+      "id": "pico",
+      "top": -114.3,
+      "left": -192.25,
+      "rotate": 270,
+      "attrs": {}
+    },
+    { "type": "wokwi-74hc595", "id": "sr1", "top": -30, "left": -52.16, "attrs": {} },
+    { "type": "wokwi-74hc595", "id": "sr2", "top": -30, "left": 24.64, "attrs": {} },
+    { "type": "wokwi-74hc595", "id": "sr3", "top": -30, "left": 101.44, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 97,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "RESET" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 155,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 213,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-2" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn4",
+      "top": 271,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-3" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn5",
+      "top": 329,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn6",
+      "top": 387,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-5" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn7",
+      "top": 445,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-6", "bounce": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn8",
+      "top": 503,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-7" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn9",
+      "top": 561,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-8" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn10",
+      "top": 619,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-9" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn11",
+      "top": 677,
+      "left": -420,
+      "attrs": { "color": "red", "xray": "1", "label": "T1-10" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn12",
+      "top": 735,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn13",
+      "top": 793,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-2" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn14",
+      "top": 851,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-3" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn15",
+      "top": 909,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn16",
+      "top": 967,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-5" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn21",
+      "top": -173,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-10" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn20",
+      "top": -231,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-9" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn19",
+      "top": -289,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-8" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn18",
+      "top": -347,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-7" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn17",
+      "top": -405,
+      "left": -420,
+      "attrs": { "color": "black", "xray": "1", "label": "T2-6", "bounce": "1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 273.8,
+      "left": -49.4,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 312,
+      "left": -35,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 273.8,
+      "left": -4.4,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 312,
+      "left": 10,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-2" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 273.8,
+      "left": 40.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 312,
+      "left": 55,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-3" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": 273.8,
+      "left": 85.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led4",
+      "top": 312,
+      "left": 100,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-4" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r5",
+      "top": 273.8,
+      "left": 130.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led5",
+      "top": 312,
+      "left": 145,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-5" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r6",
+      "top": 273.8,
+      "left": 175.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led6",
+      "top": 312,
+      "left": 190,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-6" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r7",
+      "top": 273.8,
+      "left": 220.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led7",
+      "top": 312,
+      "left": 235,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-7" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r8",
+      "top": 273.8,
+      "left": 265.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led8",
+      "top": 312,
+      "left": 280,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-8" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r9",
+      "top": 273.8,
+      "left": 310.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led9",
+      "top": 312,
+      "left": 325,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-9" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r10",
+      "top": 273.8,
+      "left": 355.6,
+      "rotate": 90,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led10",
+      "top": 312,
+      "left": 370,
+      "rotate": 180,
+      "attrs": { "color": "red", "label": "T1-10" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r11",
+      "top": 273.8,
+      "left": 430.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led11",
+      "top": 312,
+      "left": 445,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r12",
+      "top": 273.8,
+      "left": 475.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led12",
+      "top": 312,
+      "left": 490,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-2" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r13",
+      "top": 273.8,
+      "left": 520.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led13",
+      "top": 312,
+      "left": 535,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-3" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r14",
+      "top": 273.8,
+      "left": 565.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led14",
+      "top": 312,
+      "left": 580,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-4" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r15",
+      "top": 273.8,
+      "left": 610.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led15",
+      "top": 312,
+      "left": 625,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-5" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r16",
+      "top": 273.8,
+      "left": 655.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led16",
+      "top": 312,
+      "left": 670,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-6" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r17",
+      "top": 273.8,
+      "left": 700.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led17",
+      "top": 312,
+      "left": 715,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-7" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r18",
+      "top": 273.8,
+      "left": 745.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led18",
+      "top": 312,
+      "left": 760,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-8" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r19",
+      "top": 273.8,
+      "left": 790.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led19",
+      "top": 312,
+      "left": 805,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-9" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r20",
+      "top": 273.8,
+      "left": 835.6,
+      "rotate": 90,
+      "attrs": { "value": "100" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led20",
+      "top": 312,
+      "left": 850,
+      "rotate": 180,
+      "attrs": { "color": "blue", "label": "T2-10" }
+    }
+  ],
+  "connections": [
+    [ "bb1:3t.a", "bb1:tn.1", "black", [ "v0" ] ],
+    [ "bb1:5t.a", "bb1:tp.1", "red", [ "v-19.2", "h-28.8", "v-19.2" ] ],
+    [ "bb1:18b.j", "bb1:bn.14", "black", [ "v0" ] ],
+    [ "bb1:tp.16", "bb1:21t.a", "red", [ "v0" ] ],
+    [ "bb1:tp.21", "bb1:27t.a", "red", [ "v0" ] ],
+    [ "bb1:tn.19", "bb1:24t.a", "black", [ "v0" ] ],
+    [ "bb1:tp.23", "bb1:29t.a", "red", [ "v0" ] ],
+    [ "bb1:tp.28", "bb1:35t.a", "red", [ "v0" ] ],
+    [ "bb1:tn.25", "bb1:32t.a", "black", [ "v-0.1", "h8.8" ] ],
+    [ "bb1:tp.30", "bb1:37t.a", "red", [ "v0" ] ],
+    [ "bb1:tp.35", "bb1:43t.a", "red", [ "v0" ] ],
+    [ "bb1:tn.32", "bb1:40t.a", "black", [ "v0" ] ],
+    [ "bb1:bn.22", "bb1:28b.j", "black", [ "v0" ] ],
+    [ "bb1:bn.29", "bb1:36b.j", "black", [ "v0" ] ],
+    [ "bb1:bn.35", "bb1:44b.j", "black", [ "v-1.3", "h8.8" ] ],
+    [ "bb1:10t.a", "bb1:25t.a", "green", [ "v-19.2", "h144" ] ],
+    [ "bb1:25t.b", "bb1:33t.a", "green", [ "v-28.8", "h76.8" ] ],
+    [ "bb1:33t.b", "bb1:41t.a", "green", [ "v-28.8", "h76.8" ] ],
+    [ "bb1:12t.a", "bb1:26t.a", "yellow", [ "v-9.6", "h134.4" ] ],
+    [ "bb1:26t.b", "bb1:34t.a", "yellow", [ "v-19.2", "h76.8" ] ],
+    [ "bb1:34t.b", "bb1:42t.a", "yellow", [ "v-19.2", "h76.8" ] ],
+    [ "bb1:14t.a", "bb1:23t.a", "orange", [ "v-28.8", "h86.4" ] ],
+    [ "bb1:28t.a", "bb1:31t.a", "orange", [ "v-28.8", "h28.8" ] ],
+    [ "bb1:36t.a", "bb1:39t.a", "orange", [ "v-28.8", "h28.8" ] ],
+    [ "bb1:1b.j", "btn1:1.r", "gold", [ "v75.1", "h-109.2" ] ],
+    [ "bb1:2b.j", "btn2:1.r", "gold", [ "v133.1", "h-118.8" ] ],
+    [ "bb1:4b.j", "btn3:1.r", "gold", [ "v191.1", "h-138.0" ] ],
+    [ "bb1:5b.j", "btn4:1.r", "gold", [ "v249.1", "h-147.6" ] ],
+    [ "bb1:6b.j", "btn5:1.r", "gold", [ "v307.1", "h-157.2" ] ],
+    [ "bb1:7b.j", "btn6:1.r", "gold", [ "v365.1", "h-166.8" ] ],
+    [ "bb1:9b.j", "btn7:1.r", "gold", [ "v423.1", "h-186.0" ] ],
+    [ "bb1:10b.j", "btn8:1.r", "gold", [ "v481.1", "h-195.6" ] ],
+    [ "bb1:11b.j", "btn9:1.r", "gold", [ "v539.1", "h-205.2" ] ],
+    [ "bb1:12b.j", "btn10:1.r", "gold", [ "v597.1", "h-214.8" ] ],
+    [ "bb1:14b.j", "btn11:1.r", "gold", [ "v655.1", "h-234.0" ] ],
+    [ "bb1:15b.j", "btn12:1.r", "gold", [ "v713.1", "h-243.6" ] ],
+    [ "bb1:16b.j", "btn13:1.r", "gold", [ "v771.1", "h-253.2" ] ],
+    [ "bb1:17b.j", "btn14:1.r", "gold", [ "v829.1", "h-262.8" ] ],
+    [ "bb1:19b.j", "btn15:1.r", "gold", [ "v887.1", "h-282.0" ] ],
+    [ "bb1:20b.j", "btn16:1.r", "gold", [ "v945.1", "h-291.6" ] ],
+    [ "bb1:15t.a", "btn21:1.r", "blue", [ "v-89.3", "h-243.6" ] ],
+    [ "bb1:16t.a", "btn20:1.r", "blue", [ "v-147.3", "h-253.2" ] ],
+    [ "bb1:17t.a", "btn19:1.r", "blue", [ "v-205.3", "h-262.8" ] ],
+    [ "bb1:19t.a", "btn18:1.r", "blue", [ "v-263.3", "h-282.0" ] ],
+    [ "bb1:20t.a", "btn17:1.r", "blue", [ "v-321.3", "h-291.6" ] ],
+    [ "btn1:2.l", "bb1:bn.17", "black", [ "h-10", "v-29", "h387.8" ] ],
+    [ "btn2:2.l", "bb1:bn.16", "black", [ "h-16", "v-91", "h384.2" ] ],
+    [ "btn3:2.l", "bb1:bn.15", "black", [ "h-22", "v-153", "h371.0" ] ],
+    [ "btn4:2.l", "bb1:bn.13", "black", [ "h-28", "v-215", "h357.8" ] ],
+    [ "btn5:2.l", "bb1:bn.12", "black", [ "h-34", "v-277", "h354.2" ] ],
+    [ "btn6:2.l", "bb1:bn.11", "black", [ "h-40", "v-339", "h350.6" ] ],
+    [ "btn7:2.l", "bb1:bn.10", "black", [ "h-46", "v-401", "h337.4" ] ],
+    [ "btn8:2.l", "bb1:bn.9", "black", [ "h-52", "v-463", "h333.8" ] ],
+    [ "btn9:2.l", "bb1:bn.8", "black", [ "h-58", "v-525", "h330.2" ] ],
+    [ "btn10:2.l", "bb1:bn.7", "black", [ "h-64", "v-587", "h326.6" ] ],
+    [ "btn11:2.l", "bb1:bn.6", "black", [ "h-70", "v-649", "h323.0" ] ],
+    [ "btn12:2.l", "bb1:bn.5", "black", [ "h-76", "v-711", "h309.8" ] ],
+    [ "btn13:2.l", "bb1:bn.4", "black", [ "h-82", "v-773", "h306.2" ] ],
+    [ "btn14:2.l", "bb1:bn.3", "black", [ "h-88", "v-835", "h302.6" ] ],
+    [ "btn15:2.l", "bb1:bn.2", "black", [ "h-94", "v-897", "h299.0" ] ],
+    [ "btn16:2.l", "bb1:bn.1", "black", [ "h-100", "v-959", "h295.4" ] ],
+    [ "btn21:2.l", "bb1:tn.6", "black", [ "h-10", "v6", "h263.0" ] ],
+    [ "btn20:2.l", "bb1:tn.5", "black", [ "h-16", "v70", "h249.8" ] ],
+    [ "btn19:2.l", "bb1:tn.4", "black", [ "h-22", "v134", "h246.2" ] ],
+    [ "btn18:2.l", "bb1:tn.3", "black", [ "h-28", "v198", "h242.6" ] ],
+    [ "btn17:2.l", "bb1:tn.2", "black", [ "h-34", "v262", "h239.0" ] ],
+    [ "bb1:22t.b", "r1:1", "red", [ "h-14.4", "v285.1", "h36.6", "*", "v-10" ] ],
+    [ "r1:2", "led1:A", "green", [ "v0" ] ],
+    [ "bb1:21b.j", "r2:1", "red", [ "v183.1", "h76.8", "*", "v-10" ] ],
+    [ "r2:2", "led2:A", "green", [ "v0" ] ],
+    [ "led1:C", "led2:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:22b.j", "r3:1", "red", [ "v177.1", "h112.2", "*", "v-10" ] ],
+    [ "r3:2", "led3:A", "green", [ "v0" ] ],
+    [ "led2:C", "led3:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:23b.j", "r4:1", "red", [ "v171.1", "h147.6", "*", "v-10" ] ],
+    [ "r4:2", "led4:A", "green", [ "v0" ] ],
+    [ "led3:C", "led4:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:24b.j", "r5:1", "red", [ "v165.1", "h183.0", "*", "v-10" ] ],
+    [ "r5:2", "led5:A", "green", [ "v0" ] ],
+    [ "led4:C", "led5:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:25b.j", "r6:1", "red", [ "v159.1", "h218.4", "*", "v-10" ] ],
+    [ "r6:2", "led6:A", "green", [ "v0" ] ],
+    [ "led5:C", "led6:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:26b.j", "r7:1", "red", [ "v153.1", "h253.8", "*", "v-10" ] ],
+    [ "r7:2", "led7:A", "green", [ "v0" ] ],
+    [ "led6:C", "led7:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:27b.j", "r8:1", "red", [ "v147.1", "h289.2", "*", "v-10" ] ],
+    [ "r8:2", "led8:A", "green", [ "v0" ] ],
+    [ "led7:C", "led8:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:30t.b", "r9:1", "red", [ "h-14.4", "v237.1", "h319.8", "*", "v-10" ] ],
+    [ "r9:2", "led9:A", "green", [ "v0" ] ],
+    [ "led8:C", "led9:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:29b.j", "r10:1", "red", [ "v135.1", "h360.0", "*", "v-10" ] ],
+    [ "r10:2", "led10:A", "green", [ "v0" ] ],
+    [ "led9:C", "led10:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:30b.j", "r11:1", "blue", [ "v129.1", "h425.4", "*", "v-10" ] ],
+    [ "r11:2", "led11:A", "green", [ "v0" ] ],
+    [ "led10:C", "led11:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:31b.j", "r12:1", "blue", [ "v123.1", "h460.8", "*", "v-10" ] ],
+    [ "r12:2", "led12:A", "green", [ "v0" ] ],
+    [ "led11:C", "led12:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:32b.j", "r13:1", "blue", [ "v117.1", "h496.2", "*", "v-10" ] ],
+    [ "r13:2", "led13:A", "green", [ "v0" ] ],
+    [ "led12:C", "led13:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:33b.j", "r14:1", "blue", [ "v111.1", "h531.6", "*", "v-10" ] ],
+    [ "r14:2", "led14:A", "green", [ "v0" ] ],
+    [ "led13:C", "led14:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:34b.j", "r15:1", "blue", [ "v105.1", "h567.0", "*", "v-10" ] ],
+    [ "r15:2", "led15:A", "green", [ "v0" ] ],
+    [ "led14:C", "led15:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:35b.j", "r16:1", "blue", [ "v99.1", "h602.4", "*", "v-10" ] ],
+    [ "r16:2", "led16:A", "green", [ "v0" ] ],
+    [ "led15:C", "led16:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:38t.b", "r17:1", "blue", [ "h-14.4", "v189.1", "h633.0", "*", "v-10" ] ],
+    [ "r17:2", "led17:A", "green", [ "v0" ] ],
+    [ "led16:C", "led17:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:37b.j", "r18:1", "blue", [ "v87.1", "h673.2", "*", "v-10" ] ],
+    [ "r18:2", "led18:A", "green", [ "v0" ] ],
+    [ "led17:C", "led18:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:38b.j", "r19:1", "blue", [ "v81.1", "h708.6", "*", "v-10" ] ],
+    [ "r19:2", "led19:A", "green", [ "v0" ] ],
+    [ "led18:C", "led19:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "bb1:39b.j", "r20:1", "blue", [ "v75.1", "h744.0", "*", "v-10" ] ],
+    [ "r20:2", "led20:A", "green", [ "v0" ] ],
+    [ "led19:C", "led20:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
+    [ "led20:C", "bb1:bn.50", "black", [ "h8", "v55", "h40", "v-305" ] ],
+    [ "pico:GP0", "bb1:1b.h", "", [ "$bb" ] ],
+    [ "pico:GP1", "bb1:2b.h", "", [ "$bb" ] ],
+    [ "pico:GND.1", "bb1:3b.h", "", [ "$bb" ] ],
+    [ "pico:GP2", "bb1:4b.h", "", [ "$bb" ] ],
+    [ "pico:GP3", "bb1:5b.h", "", [ "$bb" ] ],
+    [ "pico:GP4", "bb1:6b.h", "", [ "$bb" ] ],
+    [ "pico:GP5", "bb1:7b.h", "", [ "$bb" ] ],
+    [ "pico:GND.2", "bb1:8b.h", "", [ "$bb" ] ],
+    [ "pico:GP6", "bb1:9b.h", "", [ "$bb" ] ],
+    [ "pico:GP7", "bb1:10b.h", "", [ "$bb" ] ],
+    [ "pico:GP8", "bb1:11b.h", "", [ "$bb" ] ],
+    [ "pico:GP9", "bb1:12b.h", "", [ "$bb" ] ],
+    [ "pico:GND.3", "bb1:13b.h", "", [ "$bb" ] ],
+    [ "pico:GP10", "bb1:14b.h", "", [ "$bb" ] ],
+    [ "pico:GP11", "bb1:15b.h", "", [ "$bb" ] ],
+    [ "pico:GP12", "bb1:16b.h", "", [ "$bb" ] ],
+    [ "pico:GP13", "bb1:17b.h", "", [ "$bb" ] ],
+    [ "pico:GND.4", "bb1:18b.h", "", [ "$bb" ] ],
+    [ "pico:GP14", "bb1:19b.h", "", [ "$bb" ] ],
+    [ "pico:GP15", "bb1:20b.h", "", [ "$bb" ] ],
+    [ "pico:GP16", "bb1:20t.c", "", [ "$bb" ] ],
+    [ "pico:GP17", "bb1:19t.c", "", [ "$bb" ] ],
+    [ "pico:GND.5", "bb1:18t.c", "", [ "$bb" ] ],
+    [ "pico:GP18", "bb1:17t.c", "", [ "$bb" ] ],
+    [ "pico:GP19", "bb1:16t.c", "", [ "$bb" ] ],
+    [ "pico:GP20", "bb1:15t.c", "", [ "$bb" ] ],
+    [ "pico:GP21", "bb1:14t.c", "", [ "$bb" ] ],
+    [ "pico:GND.6", "bb1:13t.c", "", [ "$bb" ] ],
+    [ "pico:GP22", "bb1:12t.c", "", [ "$bb" ] ],
+    [ "pico:RUN", "bb1:11t.c", "", [ "$bb" ] ],
+    [ "pico:GP26", "bb1:10t.c", "", [ "$bb" ] ],
+    [ "pico:GP27", "bb1:9t.c", "", [ "$bb" ] ],
+    [ "pico:GND.7", "bb1:8t.c", "", [ "$bb" ] ],
+    [ "pico:GP28", "bb1:7t.c", "", [ "$bb" ] ],
+    [ "pico:ADC_VREF", "bb1:6t.c", "", [ "$bb" ] ],
+    [ "pico:3V3", "bb1:5t.c", "", [ "$bb" ] ],
+    [ "pico:3V3_EN", "bb1:4t.c", "", [ "$bb" ] ],
+    [ "pico:GND.8", "bb1:3t.c", "", [ "$bb" ] ],
+    [ "pico:VSYS", "bb1:2t.c", "", [ "$bb" ] ],
+    [ "pico:VBUS", "bb1:1t.c", "", [ "$bb" ] ],
+    [ "sr1:Q1", "bb1:21b.f", "", [ "$bb" ] ],
+    [ "sr1:Q2", "bb1:22b.f", "", [ "$bb" ] ],
+    [ "sr1:Q3", "bb1:23b.f", "", [ "$bb" ] ],
+    [ "sr1:Q4", "bb1:24b.f", "", [ "$bb" ] ],
+    [ "sr1:Q5", "bb1:25b.f", "", [ "$bb" ] ],
+    [ "sr1:Q6", "bb1:26b.f", "", [ "$bb" ] ],
+    [ "sr1:Q7", "bb1:27b.f", "", [ "$bb" ] ],
+    [ "sr1:GND", "bb1:28b.f", "", [ "$bb" ] ],
+    [ "sr1:Q7S", "bb1:28t.e", "", [ "$bb" ] ],
+    [ "sr1:MR", "bb1:27t.e", "", [ "$bb" ] ],
+    [ "sr1:SHCP", "bb1:26t.e", "", [ "$bb" ] ],
+    [ "sr1:STCP", "bb1:25t.e", "", [ "$bb" ] ],
+    [ "sr1:OE", "bb1:24t.e", "", [ "$bb" ] ],
+    [ "sr1:DS", "bb1:23t.e", "", [ "$bb" ] ],
+    [ "sr1:Q0", "bb1:22t.e", "", [ "$bb" ] ],
+    [ "sr1:VCC", "bb1:21t.e", "", [ "$bb" ] ],
+    [ "sr2:Q1", "bb1:29b.f", "", [ "$bb" ] ],
+    [ "sr2:Q2", "bb1:30b.f", "", [ "$bb" ] ],
+    [ "sr2:Q3", "bb1:31b.f", "", [ "$bb" ] ],
+    [ "sr2:Q4", "bb1:32b.f", "", [ "$bb" ] ],
+    [ "sr2:Q5", "bb1:33b.f", "", [ "$bb" ] ],
+    [ "sr2:Q6", "bb1:34b.f", "", [ "$bb" ] ],
+    [ "sr2:Q7", "bb1:35b.f", "", [ "$bb" ] ],
+    [ "sr2:GND", "bb1:36b.f", "", [ "$bb" ] ],
+    [ "sr2:Q7S", "bb1:36t.e", "", [ "$bb" ] ],
+    [ "sr2:MR", "bb1:35t.e", "", [ "$bb" ] ],
+    [ "sr2:SHCP", "bb1:34t.e", "", [ "$bb" ] ],
+    [ "sr2:STCP", "bb1:33t.e", "", [ "$bb" ] ],
+    [ "sr2:OE", "bb1:32t.e", "", [ "$bb" ] ],
+    [ "sr2:DS", "bb1:31t.e", "", [ "$bb" ] ],
+    [ "sr2:Q0", "bb1:30t.e", "", [ "$bb" ] ],
+    [ "sr2:VCC", "bb1:29t.e", "", [ "$bb" ] ],
+    [ "sr3:Q1", "bb1:37b.f", "", [ "$bb" ] ],
+    [ "sr3:Q2", "bb1:38b.f", "", [ "$bb" ] ],
+    [ "sr3:Q3", "bb1:39b.f", "", [ "$bb" ] ],
+    [ "sr3:Q4", "bb1:40b.f", "", [ "$bb" ] ],
+    [ "sr3:Q5", "bb1:41b.f", "", [ "$bb" ] ],
+    [ "sr3:Q6", "bb1:42b.f", "", [ "$bb" ] ],
+    [ "sr3:Q7", "bb1:43b.f", "", [ "$bb" ] ],
+    [ "sr3:GND", "bb1:44b.f", "", [ "$bb" ] ],
+    [ "sr3:Q7S", "bb1:44t.e", "", [ "$bb" ] ],
+    [ "sr3:MR", "bb1:43t.e", "", [ "$bb" ] ],
+    [ "sr3:SHCP", "bb1:42t.e", "", [ "$bb" ] ],
+    [ "sr3:STCP", "bb1:41t.e", "", [ "$bb" ] ],
+    [ "sr3:OE", "bb1:40t.e", "", [ "$bb" ] ],
+    [ "sr3:DS", "bb1:39t.e", "", [ "$bb" ] ],
+    [ "sr3:Q0", "bb1:38t.e", "", [ "$bb" ] ],
+    [ "sr3:VCC", "bb1:37t.e", "", [ "$bb" ] ]
+  ],
+  "dependencies": {}
 }
