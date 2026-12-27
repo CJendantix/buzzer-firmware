@@ -63,9 +63,9 @@ fn resolve_conflict(pressed_buttons: [bool; NUM_BUTTONS], next_tie_winner: &mut 
 async fn main(_spawner: Spawner) {
     let p = embassy_rp::init(Default::default());
 
-    let mut shift_register_serial = Output::new(p.PIN_21, Level::Low);
-    let mut shift_register_clock = Output::new(p.PIN_22, Level::Low);
-    let mut shift_register_latch = Output::new(p.PIN_26, Level::Low);
+    let mut led_shift_register_serial = Output::new(p.PIN_21, Level::Low);
+    let mut led_shift_register_clock = Output::new(p.PIN_22, Level::Low);
+    let mut led_shift_register_latch = Output::new(p.PIN_26, Level::Low);
 
     let mut reset_button = Input::new(p.PIN_0, Pull::Up);
 
@@ -123,16 +123,16 @@ async fn main(_spawner: Spawner) {
         if buttons[chosen_button_index].is_low() {
             shift_register_write(
                 1 << chosen_button_index,
-                &mut shift_register_serial,
-                &mut shift_register_clock,
-                &mut shift_register_latch,
+                &mut led_shift_register_serial,
+                &mut led_shift_register_clock,
+                &mut led_shift_register_latch,
             );
             reset_button.wait_for_low().await;
             shift_register_write(
                 0,
-                &mut shift_register_serial,
-                &mut shift_register_clock,
-                &mut shift_register_latch,
+                &mut led_shift_register_serial,
+                &mut led_shift_register_clock,
+                &mut led_shift_register_latch,
             );
             Timer::after_millis(20).await;
         }
