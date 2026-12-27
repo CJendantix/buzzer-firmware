@@ -481,6 +481,14 @@
       "left": 850,
       "rotate": 180,
       "attrs": { "color": "blue", "label": "T2-10" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -81.3,
+      "left": -425.1,
+      "rotate": 270,
+      "attrs": { "volume": "0.1" }
     }
   ],
   "connections": [
@@ -610,6 +618,8 @@
     [ "r20:2", "led20:A", "green", [ "v0" ] ],
     [ "led19:C", "led20:C", "black", [ "h8", "v55", "*", "h8", "v55" ] ],
     [ "led20:C", "bb1:bn.50", "black", [ "h8", "v55", "h40", "v-305" ] ],
+    [ "bb1:9t.b", "bz1:2", "violet", [ "v-19.2", "h-172.8", "*", "h19.2" ] ],
+    [ "bz1:1", "bb1:tn.7", "black", [ "h28.8", "v-67.2", "h164" ] ],
     [ "pico:GP0", "bb1:1b.h", "", [ "$bb" ] ],
     [ "pico:GP1", "bb1:2b.h", "", [ "$bb" ] ],
     [ "pico:GND.1", "bb1:3b.h", "", [ "$bb" ] ],
