@@ -6,7 +6,7 @@
 #![no_main]
 
 use embassy_executor::Spawner;
-use embassy_futures::select::{Either, select, select_array};
+use embassy_futures::select::select_array;
 use embassy_rp::gpio::{Input, Level, Output, Pull};
 use embassy_time::Timer;
 use panic_probe as _;
@@ -20,7 +20,7 @@ enum Team {
 }
 
 impl Team {
-    fn other(self) -> Self {
+    fn other(&self) -> Self {
         match self {
             Team::Team1 => Team::Team2,
             Team::Team2 => Team::Team1,
@@ -44,6 +44,18 @@ fn shift_register_write(value: u32, serial: &mut Output, clock: &mut Output, lat
     latch.set_low();
 }
 
+fn resolve_conflict(pressed_buttons: [bool; NUM_BUTTONS], next_tie_winner: &mut Team) -> usize {
+    let mut team_range = match *next_tie_winner {
+        Team::Team1 => 0..NUM_BUTTONS_PER_TEAM,
+        Team::Team2 => NUM_BUTTONS_PER_TEAM..NUM_BUTTONS,
+    };
+
+    *next_tie_winner = next_tie_winner.other();
+
+    // Only called when both teams have pressed, so this always finds one
+    team_range.find(|&i| pressed_buttons[i]).unwrap()
+}
+
 #[embassy_executor::main(
     executor = "embassy_rp::executor::Executor",
     entry = "cortex_m_rt::entry"
@@ -57,8 +69,8 @@ async fn main(_spawner: Spawner) {
 
     let mut reset_button = Input::new(p.PIN_0, Pull::Up);
 
-    // Order of definition is order of tie-break. Earlier wins
-    let mut team_1_buttons = [
+    // Order of definition is order of intra-team tie-break. Earlier wins
+    let mut buttons: [Input; NUM_BUTTONS] = [
         Input::new(p.PIN_1, Pull::Up),
         Input::new(p.PIN_2, Pull::Up),
         Input::new(p.PIN_3, Pull::Up),
@@ -69,8 +81,7 @@ async fn main(_spawner: Spawner) {
         Input::new(p.PIN_8, Pull::Up),
         Input::new(p.PIN_9, Pull::Up),
         Input::new(p.PIN_10, Pull::Up),
-    ];
-    let mut team_2_buttons = [
+        // -- TEAM SPLIT AT HALF --
         Input::new(p.PIN_11, Pull::Up),
         Input::new(p.PIN_12, Pull::Up),
         Input::new(p.PIN_13, Pull::Up),
@@ -83,25 +94,35 @@ async fn main(_spawner: Spawner) {
         Input::new(p.PIN_20, Pull::Up),
     ];
 
-    // let mut next_tie_winner = Team::Team1;
+    // Swaps every tie
+    let mut next_tie_winner = Team::Team1;
 
     loop {
-        let mut inputs = team_1_buttons.iter_mut().chain(team_2_buttons.iter_mut());
-        let futures: [_; NUM_BUTTONS] =
-            core::array::from_fn(|_| inputs.next().unwrap().wait_for_falling_edge());
+        // Buttons already held down can't take part in this round's tie
+        let held = buttons.each_ref().map(|b| b.is_low());
 
-        let (_, index) = select_array(futures).await;
-        let button = if index < NUM_BUTTONS_PER_TEAM {
-            &mut team_1_buttons[index]
-        } else {
-            &mut team_2_buttons[index - NUM_BUTTONS_PER_TEAM]
-        };
+        // interrupt_index is the index of the button that triggered the hardware interrupt which woke the
+        // device. This is typically, but not always, the button we should consider to have won
+        let (_, interrupt_index) =
+            select_array(buttons.each_mut().map(|b| b.wait_for_falling_edge())).await;
 
         Timer::after_millis(10).await;
 
-        if button.is_low() {
+        let pressed: [bool; NUM_BUTTONS] =
+            core::array::from_fn(|i| buttons[i].is_low() && !held[i]);
+
+        let team_1_pressed = pressed[..NUM_BUTTONS_PER_TEAM].contains(&true);
+        let team_2_pressed = pressed[NUM_BUTTONS_PER_TEAM..].contains(&true);
+
+        let chosen_button_index = if team_1_pressed && team_2_pressed {
+            resolve_conflict(pressed, &mut next_tie_winner)
+        } else {
+            interrupt_index
+        };
+
+        if buttons[chosen_button_index].is_low() {
             shift_register_write(
-                1 << index,
+                1 << chosen_button_index,
                 &mut shift_register_serial,
                 &mut shift_register_clock,
                 &mut shift_register_latch,
