@@ -64,19 +64,14 @@ fn resolve_conflict(pressed_buttons: [bool; NUM_BUTTONS], next_tie_winner: &mut 
 
 #[embassy_executor::task]
 async fn run_buzzer(mut buzzer: Output<'static>) {
-    BUZZ.wait().await; // idle until first requested
-
     loop {
-        let work = async {
-            buzzer.set_high();
-            Timer::after_millis(BUZZER_LENGTH_MS).await;
-            buzzer.set_low();
-        };
-
-        if let Either::First(()) = select(work, BUZZ.wait()).await {
-            BUZZ.wait().await; // finished, so wait for the next request
-        }
-        // otherwise it was interrupted, so loop and start over
+        BUZZ.wait().await;
+        buzzer.set_high();
+        // each new signal restarts the timer
+        while let Either::Second(()) =
+            select(Timer::after_millis(BUZZER_LENGTH_MS), BUZZ.wait()).await
+        {}
+        buzzer.set_low();
     }
 }
 
