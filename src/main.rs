@@ -11,6 +11,8 @@ use embassy_rp::gpio::{Input, Level, Output, Pull};
 use embassy_time::Timer;
 use panic_probe as _;
 
+const NUM_BUTTONS: usize = 20;
+const NUM_BUTTONS_PER_TEAM: usize = NUM_BUTTONS / 2;
 
 enum Team {
     Team1,
@@ -24,6 +26,22 @@ impl Team {
             Team::Team2 => Team::Team1,
         }
     }
+}
+
+fn shift_register_write(value: u32, serial: &mut Output, clock: &mut Output, latch: &mut Output) {
+    for i in (0..NUM_BUTTONS).rev() {
+        if (value >> i) & 1 == 1 {
+            serial.set_high();
+        } else {
+            serial.set_low();
+        }
+
+        clock.set_high();
+        clock.set_low();
+    }
+
+    latch.set_high();
+    latch.set_low();
 }
 
 #[embassy_executor::main(
@@ -67,27 +85,34 @@ async fn main(_spawner: Spawner) {
 
     // let mut next_tie_winner = Team::Team1;
 
-    let mut led = Output::new(p.PIN_25, Level::Low);
-
     loop {
         let mut inputs = team_1_buttons.iter_mut().chain(team_2_buttons.iter_mut());
-        let futures: [_; 20] = core::array::from_fn(|_| {
-            inputs.next().unwrap().wait_for_falling_edge()
-        });
+        let futures: [_; NUM_BUTTONS] =
+            core::array::from_fn(|_| inputs.next().unwrap().wait_for_falling_edge());
 
         let (_, index) = select_array(futures).await;
-        let button = if index < 10 {
+        let button = if index < NUM_BUTTONS_PER_TEAM {
             &mut team_1_buttons[index]
         } else {
-            &mut team_2_buttons[index - 10]
+            &mut team_2_buttons[index - NUM_BUTTONS_PER_TEAM]
         };
 
         Timer::after_millis(10).await;
 
         if button.is_low() {
-            led.toggle();
+            shift_register_write(
+                1 << index,
+                &mut shift_register_serial,
+                &mut shift_register_clock,
+                &mut shift_register_latch,
+            );
             reset_button.wait_for_low().await;
-            led.set_low();
+            shift_register_write(
+                0,
+                &mut shift_register_serial,
+                &mut shift_register_clock,
+                &mut shift_register_latch,
+            );
             Timer::after_millis(20).await;
         }
     }
