@@ -1,7 +1,3 @@
-//! This example test the RP Pico on board LED.
-//!
-//! It does not work with the RP Pico W board. See wifi_blinky.rs.
-
 #![no_std]
 #![no_main]
 
@@ -79,7 +75,6 @@ async fn run_buzzer(mut buzzer: Output<'static>) {
         // otherwise it was interrupted, so loop and start over
     }
 }
-
 
 #[embassy_executor::main(
     executor = "embassy_rp::executor::Executor",
@@ -164,7 +159,6 @@ async fn main(spawner: Spawner) {
                 &mut led_shift_register_latch,
             );
 
-            
             Timer::after_millis(20).await;
         }
     }
