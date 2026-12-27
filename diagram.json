@@ -184,8 +184,6 @@
     }
   ],
   "connections": [
-    [ "pico:GP0", "$serialMonitor:RX", "", [] ],
-    [ "pico:GP1", "$serialMonitor:TX", "", [] ],
     [ "bb1:25t.b", "bb1:33t.a", "green", [ "v-28.8", "h9.6" ] ],
     [ "bb1:33t.b", "bb1:41t.a", "green", [ "v-28.8", "h76.8" ] ],
     [ "bb1:10t.a", "bb1:25t.a", "green", [ "v-19.2", "h144" ] ],
