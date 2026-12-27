@@ -80,7 +80,6 @@ async fn run_buzzer(mut buzzer: Output<'static>) {
     }
 }
 
-
 #[embassy_executor::main(
     executor = "embassy_rp::executor::Executor",
     entry = "cortex_m_rt::entry"
@@ -146,7 +145,7 @@ async fn main(spawner: Spawner) {
             interrupt_index
         };
 
-        if buttons[chosen_button_index].is_low() {
+        if pressed[chosen_button_index] {
             shift_register_write(
                 1 << chosen_button_index,
                 &mut led_shift_register_serial,
@@ -164,7 +163,6 @@ async fn main(spawner: Spawner) {
                 &mut led_shift_register_latch,
             );
 
-            
             Timer::after_millis(20).await;
         }
     }
