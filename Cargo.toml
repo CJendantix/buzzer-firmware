@@ -12,6 +12,7 @@ bench = false
 [dependencies]
 cortex-m-rt = "0.7.7"
 embassy-executor = "0.10.0"
+embassy-futures = "0.1.2"
 embassy-rp = { version = "0.10.0", features = [
     "executor-thread",
     "rp2040",
