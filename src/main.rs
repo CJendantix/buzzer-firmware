@@ -86,7 +86,8 @@ async fn main(_spawner: Spawner) {
 
         if button.is_low() {
             led.toggle();
-            button.wait_for_high().await;
+            reset_button.wait_for_low().await;
+            led.set_low();
             Timer::after_millis(20).await;
         }
     }
