@@ -134,8 +134,6 @@ async fn main(spawner: Spawner) {
         let (_, interrupt_index) =
             select_array(buttons.each_mut().map(|b| b.wait_for_falling_edge())).await;
 
-        Timer::after_millis(10).await;
-
         let pressed: [bool; NUM_BUTTONS] =
             core::array::from_fn(|i| buttons[i].is_low() && !held[i]);
 
