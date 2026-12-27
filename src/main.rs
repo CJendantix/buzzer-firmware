@@ -124,6 +124,14 @@ async fn main(spawner: Spawner) {
     // Swaps every tie
     let mut next_tie_winner = Team::Team1;
 
+    // Reset LEDs on startup
+    shift_register_write(
+        0,
+        &mut led_shift_register_serial,
+        &mut led_shift_register_clock,
+        &mut led_shift_register_latch,
+    );
+
     loop {
         // Buttons already held down can't take part in this round's tie
         let held = buttons.each_ref().map(|b| b.is_low());
